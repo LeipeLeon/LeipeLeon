@@ -7,8 +7,8 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### 👷 Recent repo's I've worked on
 
-- [Memoriam-tv/PiTestCardGenerator](https://github.com/Memoriam-tv/PiTestCardGenerator) - A test] (5 days ago)
-- [LeipeLeon/blog](https://github.com/LeipeLeon/blog) - Personal Blog @ https://blog.wendbaar.nl/ (5 days ago)
+- [Memoriam-tv/PiTestCardGenerator](https://github.com/Memoriam-tv/PiTestCardGenerator) - A test] (6 days ago)
+- [LeipeLeon/blog](https://github.com/LeipeLeon/blog) - Personal Blog @ https://blog.wendbaar.nl/ (6 days ago)
 - [LeipeLeon/code_beam_2026](https://github.com/LeipeLeon/code_beam_2026) - CodeBEAM hackathon: Let It Crash, a funny Code BEAM companion app (Phoenix LiveView). Vibecoded with omp and cmux. (1 month ago)
 - [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) - Create an image for use in a TRMNL display (4 months ago)
 - [bibendi/dip](https://github.com/bibendi/dip) - The dip is a CLI dev–tool that provides native-like interaction with a Dockerized application. (6 months ago)
@@ -27,7 +27,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### 🔨 Latest Pull Requests I published
 
-- [Add Flipper group](https://github.com/depfu/package-groups/pull/1) on [depfu/package-groups](https://github.com/depfu/package-groups) (6 days ago)
+- [Add Flipper group](https://github.com/depfu/package-groups/pull/1) on [depfu/package-groups](https://github.com/depfu/package-groups) (1 week ago)
 - [Update README to match current pipeline](https://github.com/LeipeLeon/zonneplan/pull/13) on [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) (6 months ago)
 - [feat: add `preflight` hook to run commands before `dip compose`](https://github.com/bibendi/dip/pull/188) on [bibendi/dip](https://github.com/bibendi/dip) (6 months ago)
 - [feat: add `preflight` hook to run commands before `dip compose`](https://github.com/LeipeLeon/dip/pull/1) on [LeipeLeon/dip](https://github.com/LeipeLeon/dip) (6 months ago)
@@ -43,14 +43,14 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### ⭐ Recent stars
 
-- [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (5 days ago)
-- [christianjbrown/camtwisted](https://github.com/christianjbrown/camtwisted) - A virtual camera for macOS with scenes, sources, effects and live streaming, inspired by CamTwist (6 days ago)
+- [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (6 days ago)
+- [christianjbrown/camtwisted](https://github.com/christianjbrown/camtwisted) - A virtual camera for macOS with scenes, sources, effects and live streaming, inspired by CamTwist (1 week ago)
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world (1 week ago)
-- [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) - A distributed, protocol-compatible relay for Paseo (2 weeks ago)
-- [zoolutions/stationery](https://github.com/zoolutions/stationery) - Pure-Ruby, Phlex-style PDF documents: box layout, TrueType fonts, images. No Prawn, no Chrome. (4 weeks ago)
-- [hattoriai/fude](https://github.com/hattoriai/fude) (1 month ago)
+- [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) - A distributed, protocol-compatible relay for Paseo (3 weeks ago)
+- [zoolutions/stationery](https://github.com/zoolutions/stationery) - Pure-Ruby, Phlex-style PDF documents: box layout, TrueType fonts, images. No Prawn, no Chrome. (1 month ago)
+- [hattoriai/fude](https://github.com/hattoriai/fude) - Charts for Phoenix: charts for LiveView drawn from your data, that update live, with a spec you can save, keyboard and screen reader support and Sumi&#39;s looks. (1 month ago)
 - [parthh01/sphinx](https://github.com/parthh01/sphinx) - You can outsource your thinking, but not your understanding. A hook for agent-assisted development that quizzes you on the changes before you push to prod. (1 month ago)
-- [hattoriai/hakushi](https://github.com/hattoriai/hakushi) (1 month ago)
+- [hattoriai/hakushi](https://github.com/hattoriai/hakushi) - Canvas for Phoenix: nodes of your own HEEx on an endless sheet, joined by edges, with every change checked on the server, and optional live collaboration with Issho. (1 month ago)
 - [rubycdp/cuprite](https://github.com/rubycdp/cuprite) - Headless Chrome/Chromium driver for Capybara (2 months ago)
 - [Jorji49/streamtop](https://github.com/Jorji49/streamtop) - Terminal monitor for live HLS, DASH, and IPTV streams. Wire probes, TR 101 290, SCTE-35, Prometheus and OpenTelemetry metrics. Rust CLI and TUI. (2 months ago)
 - [FluidInference/FluidAudio](https://github.com/FluidInference/FluidAudio) - Frontier CoreML audio models in your apps — text-to-speech, speech-to-text, voice activity detection, and speaker diarization. In Swift, powered by SOTA open source.  (2 months ago)
