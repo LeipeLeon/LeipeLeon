@@ -44,8 +44,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 ### ⭐ Recent stars
 
 - [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (1 week ago)
-- [christianjbrown/camtwisted](https://github.com/christianjbrown/camtwisted) - A virtual camera for macOS with scenes, sources, effects and live streaming, inspired by CamTwist (1 week ago)
-- [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world (1 week ago)
+- [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world (2 weeks ago)
 - [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) - A distributed, protocol-compatible relay for Paseo (3 weeks ago)
 - [zoolutions/stationery](https://github.com/zoolutions/stationery) - Pure-Ruby, Phlex-style PDF documents: box layout, TrueType fonts, images. No Prawn, no Chrome. (1 month ago)
 - [hattoriai/fude](https://github.com/hattoriai/fude) - Charts for Phoenix: charts for LiveView drawn from your data, that update live, with a spec you can save, keyboard and screen reader support and Sumi&#39;s looks. (1 month ago)
@@ -68,3 +67,4 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 - [pbs/media-preview-hls-iframe](https://github.com/pbs/media-preview-hls-iframe) - Media Chrome &lt;slot=&#34;preview&#34;&gt; add-on that renders hls.js I-frame trick-play previews on time-range hover. (6 months ago)
 - [Glimesh/stream-sniff](https://github.com/Glimesh/stream-sniff) - Stream Sniff analyzes your live video encoding to give you the best stream possible  (6 months ago)
 - [66HEX/frame](https://github.com/66HEX/frame) - FFmpeg GUI (6 months ago)
+- [Breakthrough/PySceneDetect](https://github.com/Breakthrough/PySceneDetect) - :movie_camera: Python and OpenCV-based scene cut/transition detection program &amp; library. (6 months ago)
