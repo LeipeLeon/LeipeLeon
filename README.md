@@ -27,8 +27,8 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### 🔨 Latest Pull Requests I published
 
-- [Document the Apple Silicon build and add a Brewfile](https://github.com/mean00/avidemux2/pull/574) on [mean00/avidemux2](https://github.com/mean00/avidemux2) (5 days ago)
-- [Add Flipper group](https://github.com/depfu/package-groups/pull/1) on [depfu/package-groups](https://github.com/depfu/package-groups) (2 weeks ago)
+- [Document the Apple Silicon build and add a Brewfile](https://github.com/mean00/avidemux2/pull/574) on [mean00/avidemux2](https://github.com/mean00/avidemux2) (6 days ago)
+- [Add Flipper group](https://github.com/depfu/package-groups/pull/1) on [depfu/package-groups](https://github.com/depfu/package-groups) (3 weeks ago)
 - [Update README to match current pipeline](https://github.com/LeipeLeon/zonneplan/pull/13) on [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) (6 months ago)
 - [feat: add `preflight` hook to run commands before `dip compose`](https://github.com/bibendi/dip/pull/188) on [bibendi/dip](https://github.com/bibendi/dip) (6 months ago)
 - [feat: add `preflight` hook to run commands before `dip compose`](https://github.com/LeipeLeon/dip/pull/1) on [LeipeLeon/dip](https://github.com/LeipeLeon/dip) (6 months ago)
@@ -43,7 +43,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### ⭐ Recent stars
 
-- [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) - Ruby Date Recurrence Library - Allows easy creation of recurrence rules and fast querying (4 days ago)
+- [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) - Ruby Date Recurrence Library - Allows easy creation of recurrence rules and fast querying (5 days ago)
 - [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (2 weeks ago)
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world (3 weeks ago)
 - [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) - A distributed, protocol-compatible relay for Paseo (1 month ago)
