@@ -7,8 +7,8 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### 👷 Recent repo's I've worked on
 
-- [Memoriam-tv/PiTestCardGenerator](https://github.com/Memoriam-tv/PiTestCardGenerator) - A test] (3 weeks ago)
-- [LeipeLeon/blog](https://github.com/LeipeLeon/blog) - Personal Blog @ https://blog.wendbaar.nl/ (3 weeks ago)
+- [Memoriam-tv/PiTestCardGenerator](https://github.com/Memoriam-tv/PiTestCardGenerator) - A test] (4 weeks ago)
+- [LeipeLeon/blog](https://github.com/LeipeLeon/blog) - Personal Blog @ https://blog.wendbaar.nl/ (4 weeks ago)
 - [LeipeLeon/code_beam_2026](https://github.com/LeipeLeon/code_beam_2026) - CodeBEAM hackathon: Let It Crash, a funny Code BEAM companion app (Phoenix LiveView). Vibecoded with omp and cmux. (1 month ago)
 - [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) - Create an image for use in a TRMNL display (4 months ago)
 - [bibendi/dip](https://github.com/bibendi/dip) - The dip is a CLI dev–tool that provides native-like interaction with a Dockerized application. (7 months ago)
@@ -27,7 +27,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### 🔨 Latest Pull Requests I published
 
-- [Document the Apple Silicon build and add a Brewfile](https://github.com/mean00/avidemux2/pull/574) on [mean00/avidemux2](https://github.com/mean00/avidemux2) (1 week ago)
+- [Document the Apple Silicon build and add a Brewfile](https://github.com/mean00/avidemux2/pull/574) on [mean00/avidemux2](https://github.com/mean00/avidemux2) (2 weeks ago)
 - [Add Flipper group](https://github.com/depfu/package-groups/pull/1) on [depfu/package-groups](https://github.com/depfu/package-groups) (4 weeks ago)
 - [Update README to match current pipeline](https://github.com/LeipeLeon/zonneplan/pull/13) on [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) (7 months ago)
 - [feat: add `preflight` hook to run commands before `dip compose`](https://github.com/bibendi/dip/pull/188) on [bibendi/dip](https://github.com/bibendi/dip) (7 months ago)
@@ -43,9 +43,9 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### ⭐ Recent stars
 
-- [marcoarment/flame](https://github.com/marcoarment/flame) - Forecast&#39;s modifications to the LAME MP3 encoder (4 days ago)
+- [marcoarment/flame](https://github.com/marcoarment/flame) - Forecast&#39;s modifications to the LAME MP3 encoder (5 days ago)
 - [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) - Ruby Date Recurrence Library - Allows easy creation of recurrence rules and fast querying (1 week ago)
-- [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (3 weeks ago)
+- [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (4 weeks ago)
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world (1 month ago)
 - [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) - A distributed, protocol-compatible relay for Paseo (1 month ago)
 - [zoolutions/stationery](https://github.com/zoolutions/stationery) - Pure-Ruby, Phlex-style PDF documents: box layout, TrueType fonts, images. No Prawn, no Chrome. (1 month ago)
@@ -64,7 +64,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 - [roundhouse-rb/roundhouse](https://github.com/roundhouse-rb/roundhouse) - Rails as a specification; the deployment target is a build flag (6 months ago)
 - [Rails-Designer/fuik](https://github.com/Rails-Designer/fuik) - Rails engine that catches and stores webhooks from any provider (6 months ago)
 - [bcantrill/BattleTris](https://github.com/bcantrill/BattleTris) - Two-player networked tetris with a twist (6 months ago)
-- [denoland/clawpatrol](https://github.com/denoland/clawpatrol) - Security firewall for agents (6 months ago)
+- [denoland/clawpatrol](https://github.com/denoland/clawpatrol) - Security firewall for agents (7 months ago)
 - [tantara/openbrief](https://github.com/tantara/openbrief) (7 months ago)
 - [pbs/media-preview-hls-iframe](https://github.com/pbs/media-preview-hls-iframe) - Media Chrome &lt;slot=&#34;preview&#34;&gt; add-on that renders hls.js I-frame trick-play previews on time-range hover. (7 months ago)
 - [Glimesh/stream-sniff](https://github.com/Glimesh/stream-sniff) - Stream Sniff analyzes your live video encoding to give you the best stream possible  (7 months ago)
