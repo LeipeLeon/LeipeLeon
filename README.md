@@ -9,7 +9,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 - [Memoriam-tv/PiTestCardGenerator](https://github.com/Memoriam-tv/PiTestCardGenerator) - A test] (1 month ago)
 - [LeipeLeon/blog](https://github.com/LeipeLeon/blog) - Personal Blog @ https://blog.wendbaar.nl/ (1 month ago)
-- [LeipeLeon/code_beam_2026](https://github.com/LeipeLeon/code_beam_2026) - CodeBEAM hackathon: Let It Crash, a funny Code BEAM companion app (Phoenix LiveView). Vibecoded with omp and cmux. (1 month ago)
+- [LeipeLeon/code_beam_2026](https://github.com/LeipeLeon/code_beam_2026) - CodeBEAM hackathon: Let It Crash, a funny Code BEAM companion app (Phoenix LiveView). Vibecoded with omp and cmux. (2 months ago)
 - [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) - Create an image for use in a TRMNL display (4 months ago)
 - [bibendi/dip](https://github.com/bibendi/dip) - The dip is a CLI dev–tool that provides native-like interaction with a Dockerized application. (7 months ago)
 
@@ -43,15 +43,15 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### ⭐ Recent stars
 
-- [Deep-Symmetry/beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Trigger events and automate shows in response to events on Pioneer CDJs (2 days ago)
-- [strikeout/autoblink](https://github.com/strikeout/autoblink) - Bridge between Pioneer CDJ/XDJ hardware (Pro DJ Link) and MIDI clock, MTC, CC, OSC and MIDI note output. Lets any DMX light setup, DAW, drum machine, or hardware synth stay in sync with your DJ setup.  (2 days ago)
+- [Deep-Symmetry/beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Trigger events and automate shows in response to events on Pioneer CDJs (3 days ago)
+- [strikeout/autoblink](https://github.com/strikeout/autoblink) - Bridge between Pioneer CDJ/XDJ hardware (Pro DJ Link) and MIDI clock, MTC, CC, OSC and MIDI note output. Lets any DMX light setup, DAW, drum machine, or hardware synth stay in sync with your DJ setup.  (3 days ago)
 - [marcoarment/flame](https://github.com/marcoarment/flame) - Forecast&#39;s modifications to the LAME MP3 encoder (1 week ago)
 - [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) - Ruby Date Recurrence Library - Allows easy creation of recurrence rules and fast querying (2 weeks ago)
 - [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (1 month ago)
 - [iptv-org/iptv](https://github.com/iptv-org/iptv) - Collection of publicly available IPTV channels from all over the world (1 month ago)
 - [getpaseo/paseo-relay](https://github.com/getpaseo/paseo-relay) - A distributed, protocol-compatible relay for Paseo (1 month ago)
 - [zoolutions/stationery](https://github.com/zoolutions/stationery) - Pure-Ruby, Phlex-style PDF documents: box layout, TrueType fonts, images. No Prawn, no Chrome. (1 month ago)
-- [hattoriai/fude](https://github.com/hattoriai/fude) - Charts for Phoenix: charts for LiveView drawn from your data, that update live, with a spec you can save, keyboard and screen reader support and Sumi&#39;s looks. (1 month ago)
+- [hattoriai/fude](https://github.com/hattoriai/fude) - Charts for Phoenix: charts for LiveView drawn from your data, that update live, with a spec you can save, keyboard and screen reader support and Sumi&#39;s looks. (2 months ago)
 - [parthh01/sphinx](https://github.com/parthh01/sphinx) - You can outsource your thinking, but not your understanding. A hook for agent-assisted development that quizzes you on the changes before you push to prod. (2 months ago)
 - [hattoriai/hakushi](https://github.com/hattoriai/hakushi) - Canvas for Phoenix: nodes of your own HEEx on an endless sheet, joined by edges, with every change checked on the server, and optional live collaboration with Issho. (2 months ago)
 - [rubycdp/cuprite](https://github.com/rubycdp/cuprite) - Headless Chrome/Chromium driver for Capybara (3 months ago)
