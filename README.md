@@ -43,8 +43,8 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### ⭐ Recent stars
 
-- [Deep-Symmetry/beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Trigger events and automate shows in response to events on Pioneer CDJs (3 days ago)
-- [strikeout/autoblink](https://github.com/strikeout/autoblink) - Bridge between Pioneer CDJ/XDJ hardware (Pro DJ Link) and MIDI clock, MTC, CC, OSC and MIDI note output. Lets any DMX light setup, DAW, drum machine, or hardware synth stay in sync with your DJ setup.  (3 days ago)
+- [Deep-Symmetry/beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Trigger events and automate shows in response to events on Pioneer CDJs (4 days ago)
+- [strikeout/autoblink](https://github.com/strikeout/autoblink) - Bridge between Pioneer CDJ/XDJ hardware (Pro DJ Link) and MIDI clock, MTC, CC, OSC and MIDI note output. Lets any DMX light setup, DAW, drum machine, or hardware synth stay in sync with your DJ setup.  (4 days ago)
 - [marcoarment/flame](https://github.com/marcoarment/flame) - Forecast&#39;s modifications to the LAME MP3 encoder (1 week ago)
 - [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) - Ruby Date Recurrence Library - Allows easy creation of recurrence rules and fast querying (2 weeks ago)
 - [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (1 month ago)
@@ -65,6 +65,6 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 - [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) - macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do (6 months ago)
 - [roundhouse-rb/roundhouse](https://github.com/roundhouse-rb/roundhouse) - Rails as a specification; the deployment target is a build flag (6 months ago)
 - [Rails-Designer/fuik](https://github.com/Rails-Designer/fuik) - Rails engine that catches and stores webhooks from any provider (6 months ago)
-- [bcantrill/BattleTris](https://github.com/bcantrill/BattleTris) - Two-player networked tetris with a twist (6 months ago)
+- [bcantrill/BattleTris](https://github.com/bcantrill/BattleTris) - Two-player networked tetris with a twist (7 months ago)
 - [denoland/clawpatrol](https://github.com/denoland/clawpatrol) - Security firewall for agents (7 months ago)
 - [tantara/openbrief](https://github.com/tantara/openbrief) (7 months ago)
