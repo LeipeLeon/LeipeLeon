@@ -10,7 +10,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 - [Memoriam-tv/PiTestCardGenerator](https://github.com/Memoriam-tv/PiTestCardGenerator) - A test] (1 month ago)
 - [LeipeLeon/blog](https://github.com/LeipeLeon/blog) - Personal Blog @ https://blog.wendbaar.nl/ (1 month ago)
 - [LeipeLeon/code_beam_2026](https://github.com/LeipeLeon/code_beam_2026) - CodeBEAM hackathon: Let It Crash, a funny Code BEAM companion app (Phoenix LiveView). Vibecoded with omp and cmux. (2 months ago)
-- [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) - Create an image for use in a TRMNL display (4 months ago)
+- [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) - Create an image for use in a TRMNL display (5 months ago)
 - [bibendi/dip](https://github.com/bibendi/dip) - The dip is a CLI dev–tool that provides native-like interaction with a Dockerized application. (7 months ago)
 
 ### 🌱 My latest projects
@@ -27,7 +27,7 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### 🔨 Latest Pull Requests I published
 
-- [Document the Apple Silicon build and add a Brewfile](https://github.com/mean00/avidemux2/pull/574) on [mean00/avidemux2](https://github.com/mean00/avidemux2) (2 weeks ago)
+- [Document the Apple Silicon build and add a Brewfile](https://github.com/mean00/avidemux2/pull/574) on [mean00/avidemux2](https://github.com/mean00/avidemux2) (3 weeks ago)
 - [Add Flipper group](https://github.com/depfu/package-groups/pull/1) on [depfu/package-groups](https://github.com/depfu/package-groups) (1 month ago)
 - [Update README to match current pipeline](https://github.com/LeipeLeon/zonneplan/pull/13) on [LeipeLeon/zonneplan](https://github.com/LeipeLeon/zonneplan) (7 months ago)
 - [feat: add `preflight` hook to run commands before `dip compose`](https://github.com/bibendi/dip/pull/188) on [bibendi/dip](https://github.com/bibendi/dip) (7 months ago)
@@ -43,9 +43,12 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 
 ### ⭐ Recent stars
 
-- [dariusk/rss-to-activitypub](https://github.com/dariusk/rss-to-activitypub) - An RSS to ActivityPub converter. (1 day ago)
-- [Deep-Symmetry/beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Trigger events and automate shows in response to events on Pioneer CDJs (6 days ago)
-- [strikeout/autoblink](https://github.com/strikeout/autoblink) - Bridge between Pioneer CDJ/XDJ hardware (Pro DJ Link) and MIDI clock, MTC, CC, OSC and MIDI note output. Lets any DMX light setup, DAW, drum machine, or hardware synth stay in sync with your DJ setup.  (6 days ago)
+- [markqvist/Reticulum](https://github.com/markqvist/Reticulum) - The cryptography-based networking stack for building unstoppable networks with LoRa, Packet Radio, WiFi and everything in between. (1 day ago)
+- [markqvist/Sideband](https://github.com/markqvist/Sideband) - LXMF client for Android, Linux and macOS allowing you to communicate with people or LXMF-compatible systems over Reticulum networks using LoRa, Packet Radio, WiFi, I2P, or anything else Reticulum supports. (1 day ago)
+- [niri-wm/niri](https://github.com/niri-wm/niri) - A scrollable-tiling Wayland compositor. (1 day ago)
+- [dariusk/rss-to-activitypub](https://github.com/dariusk/rss-to-activitypub) - An RSS to ActivityPub converter. (2 days ago)
+- [Deep-Symmetry/beat-link-trigger](https://github.com/Deep-Symmetry/beat-link-trigger) - Trigger events and automate shows in response to events on Pioneer CDJs (1 week ago)
+- [strikeout/autoblink](https://github.com/strikeout/autoblink) - Bridge between Pioneer CDJ/XDJ hardware (Pro DJ Link) and MIDI clock, MTC, CC, OSC and MIDI note output. Lets any DMX light setup, DAW, drum machine, or hardware synth stay in sync with your DJ setup.  (1 week ago)
 - [marcoarment/flame](https://github.com/marcoarment/flame) - Forecast&#39;s modifications to the LAME MP3 encoder (1 week ago)
 - [ice-cube-ruby/ice_cube](https://github.com/ice-cube-ruby/ice_cube) - Ruby Date Recurrence Library - Allows easy creation of recurrence rules and fast querying (2 weeks ago)
 - [fredley/minimp3-pd](https://github.com/fredley/minimp3-pd) - Playdate compatible minimalistic MP3 decoder single header library (1 month ago)
@@ -65,6 +68,3 @@ My name is **Leon Berenschot** and I'm mainly a **Ruby Developer** while tipping
 - [kFYatek/bbc-testcards](https://github.com/kFYatek/bbc-testcards) - BBC Test Card Restoration Project (6 months ago)
 - [darrylmorley/whatcable](https://github.com/darrylmorley/whatcable) - macOS menu bar app that tells you, in plain English, what each USB-C cable plugged into your Mac can actually do (6 months ago)
 - [roundhouse-rb/roundhouse](https://github.com/roundhouse-rb/roundhouse) - Rails as a specification; the deployment target is a build flag (6 months ago)
-- [Rails-Designer/fuik](https://github.com/Rails-Designer/fuik) - Rails engine that catches and stores webhooks from any provider (6 months ago)
-- [bcantrill/BattleTris](https://github.com/bcantrill/BattleTris) - Two-player networked tetris with a twist (7 months ago)
-- [denoland/clawpatrol](https://github.com/denoland/clawpatrol) - Security firewall for agents (7 months ago)
